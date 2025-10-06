@@ -1,0 +1,46 @@
+ide`s
+	VsCode (local)
+	Fronteditor (online)
+		https://www.fronteditor.dev/
+	
+figma - ferramenta de design	
+	mfm.desenv
+	...#1
+	https://www.figma.com/files/team/1303881465687350464/recents-and-sharing?fuid=1303881461353039021
+	
+whimsical - mapa mental	
+	mfm.desenv
+	...#1
+	https://whimsical.com/everyone-at-marciodev-GXoM3hsexqMUSLCuZbiXTs
+	
+tldraw whiteboards - (lousa online)
+	https://www.tldraw.com/
+
+notion - anotações online
+	https://www.notion.com/pt
+	
+obsidian - anotações local
+	https://obsidian.md/
+	
+documentação
+	mdn (mozilla)
+		https://developer.mozilla.org/en-US/
+	DevDocs
+		https://devdocs.io/
+	
+git	
+	JackSparrowDev
+	mf_messias@yahoo.com.br
+	...#1
+
+	https://stackoverflow.com/questions/29297154/github-invalid-username-or-password	
+	https://github.com/settings/tokens
+	
+
+
+	
+		
+	
+	
+	
+	
