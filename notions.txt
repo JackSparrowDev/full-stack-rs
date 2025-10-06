@@ -35,6 +35,9 @@ git
 
 	https://stackoverflow.com/questions/29297154/github-invalid-username-or-password	
 	https://github.com/settings/tokens
+
+	verificar uso de tokens
+	
 	
 
 
